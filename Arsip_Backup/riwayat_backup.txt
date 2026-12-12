@@ -1,0 +1,25 @@
+
+	                   2	C:\Users\Advan\OneDrive\Desktop\PROJECT 6 RECOVERY\SimulasiDrive_D\Sesi_1\
+	    New File  		      22	basisdata_1.db100%  
+	    New File  		      20	pengaturan_1.ini100%  
+	  New Dir          5	C:\Users\Advan\OneDrive\Desktop\PROJECT 6 RECOVERY\SimulasiDrive_D\Sesi_1\Bagian_1\
+	    New File  		      17	materi_1_B1.pdf100%  
+	    New File  		      17	rekap_1_B1.csv100%  
+	    New File  		      17	ringkasan_1_B1.txt100%  
+	    New File  		      17	skrip_1_B1.bat100%  
+	    New File  		      18	tugas_1_B1.docx100%  
+	  New Dir          5	C:\Users\Advan\OneDrive\Desktop\PROJECT 6 RECOVERY\SimulasiDrive_D\Sesi_1\Bagian_2\
+	    New File  		      12	berkas_1_1.txt100%  
+	    New File  		      12	berkas_2_1.csv100%  
+	    New File  		      12	berkas_3_1.docx100%  
+	    New File  		      12	berkas_4_1.py100%  
+	    New File  		      12	berkas_5_1.jpg100%  
+	  New Dir          6	C:\Users\Advan\OneDrive\Desktop\PROJECT 6 RECOVERY\SimulasiDrive_D\Sesi_1\Bagian_3\
+	    New File  		      12	arsip_1_1.txt100%  
+	    New File  		      12	arsip_2_1.ini100%  
+	    New File  		      12	arsip_3_1.pdf100%  
+	    New File  		      12	arsip_4_1.xml100%  
+	    New File  		      12	arsip_5_1.csv100%  
+	    New File  		      12	arsip_6_1.py100%  
+Backup selesai pada 13/12/2026  1.49.55,38 
+Email tidak terkirim atau blat belum dikonfigurasi. 
